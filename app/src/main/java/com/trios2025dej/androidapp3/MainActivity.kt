@@ -29,7 +29,7 @@ class MainActivity : AppCompatActivity() {
 
     private val LOCATION_PERMISSION_REQUEST = 100
     private lateinit var locationCallback: LocationCallback
-    private val WEATHER_API_KEY = "286c6da131b8f5a2b5ff9ae1be91af7a" // <-- Replace with your OpenWeatherMap API Key
+    private val WEATHER_API_KEY = "ADD_YOUR_API" // <-- Replace with your OpenWeatherMap API Key
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
